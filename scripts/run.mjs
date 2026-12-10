@@ -160,15 +160,14 @@ function updateRecord(record, payload, res) {
 async function main() {
   const env = process.env, force = env.FORCE === '1' || env.FORCE === 'true';
   const local = env.LOCAL_BLS;
-  let cal = {};
+  let cal = {}, cpiPpiDay = false;
   if (!local) {
     cal = await releaseCalendar(env.FRED_API_KEY);
     const today = nyDate();
     const hits = Object.entries(cal).filter(([, ds]) => ds.includes(today)).map(([k]) => k);
     if (!hits.length && !force) { console.log(`${today}: no CPI/PPI/PCE release today, nothing to do.`); return; }
     console.log(`${today}: release day (${hits.join(', ') || 'forced'})`);
-    // Email on CPI/PPI days (and manual runs), not on PCE-only days.
-    if (env.GITHUB_OUTPUT) fs.appendFileSync(env.GITHUB_OUTPUT, `email=${hits.some(h => h !== 'PCE') || force}\n`);
+    cpiPpiDay = hits.some(h => h !== 'PCE');
   }
   const y1 = new Date().getFullYear(), y0 = y1 - M.BACK_YEARS;
   let price, nom, bls;
@@ -184,6 +183,9 @@ async function main() {
   }
   const res = M.runModel_(price, nom, bls.data);
   const payload = buildPayload(res, cal, [...bls.failed, ...staleSeries(M.blsIds_(), bls.data)]);
+  // Email on CPI/PPI days once that data is actually in (and on manual runs); never on PCE-only days,
+  // and never for a run before the release that only picked up small revisions.
+  if (env.GITHUB_OUTPUT) fs.appendFileSync(env.GITHUB_OUTPUT, `email=${force || (cpiPpiDay && payload.status !== 'waiting')}\n`);
 
   const dataPath = path.join(DOCS, 'data.json'), recPath = path.join(DOCS, 'record.json');
   const old = fs.existsSync(dataPath) ? JSON.parse(fs.readFileSync(dataPath, 'utf8')) : null;

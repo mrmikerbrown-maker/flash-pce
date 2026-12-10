@@ -1,13 +1,8 @@
 name: Update Flash PCE
 
 on:
-  schedule:
-    # Weekdays. CPI/PPI/PCE come out at 8:30am New York time (12:30 or 13:30 UTC depending on DST).
-    # Three tries cover GitHub's start delays and the odd slow API. On non-release days the job
-    # checks FRED's release calendar and stops in seconds.
-    - cron: '50 12 * * 1-5'
-    - cron: '50 13 * * 1-5'
-    - cron: '45 14 * * 1-5'
+  # Runs are started by cron-job.org (13:35 and 14:35 London on weekdays, plus 06:00 for the PCE-morning email).
+  # GitHub's own schedule was dropped: it fired hours late (even before the data was out) and caused stray emails.
   workflow_dispatch:
     inputs:
       force:
