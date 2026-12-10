@@ -12,11 +12,11 @@
   "ayCore": 3.2611
  },
  "2026-11": {
-  "head": 0.278,
+  "head": 0.051,
   "core": 0.253,
-  "status": "waiting",
-  "asOf": "2026-12-10T05:15:11.912Z",
-  "yHead": 3.93,
+  "status": "provisional",
+  "asOf": "2026-12-10T13:41:06.393Z",
+  "yHead": 3.69,
   "yCore": 3.36
  }
 }
