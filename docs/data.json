@@ -5,24 +5,25 @@
  "cpiIn": false,
  "ppiIn": false,
  "headline": {
-  "mom": 0.276,
-  "ann": 3.37,
-  "yoy": 3.92
+  "mom": 0.278,
+  "ann": 3.39,
+  "yoy": 3.93
  },
  "core": {
-  "mom": 0.251,
-  "ann": 3.05,
+  "mom": 0.253,
+  "ann": 3.07,
   "yoy": 3.36
  },
  "coverage": {
-  "own history": 100
+  "own history": 96.2,
+  "earnings": 3.8
  },
  "groups": {
   "Core goods": 3,
   "Food": 1.2,
   "Energy": 4.1,
   "Housing": 4.1,
-  "Core services ex housing": 15.2
+  "Core services ex housing": 15.4
  },
  "lines": [
   {
@@ -2299,11 +2300,11 @@
    "group": "Core services ex housing",
    "core": true,
    "weight": 0.007,
-   "mom": 0.284,
+   "mom": 0.212,
    "headBp": 0,
    "coreBp": 0,
-   "how": "own history",
-   "method": "avg24"
+   "how": "earnings",
+   "method": "P:CES0800000003/SA"
   },
   {
    "line": 303,
@@ -2323,11 +2324,11 @@
    "group": "Core services ex housing",
    "core": true,
    "weight": 0.087,
-   "mom": 0.308,
-   "headBp": 0.03,
-   "coreBp": 0.03,
-   "how": "own history",
-   "method": "avg24"
+   "mom": 0.212,
+   "headBp": 0.02,
+   "coreBp": 0.02,
+   "how": "earnings",
+   "method": "P:CES0800000003/SA"
   },
   {
    "line": 305,
@@ -2335,11 +2336,11 @@
    "group": "Core services ex housing",
    "core": true,
    "weight": 0.07,
-   "mom": -0.011,
-   "headBp": 0,
-   "coreBp": 0,
-   "how": "own history",
-   "method": "avg6"
+   "mom": 0.212,
+   "headBp": 0.01,
+   "coreBp": 0.02,
+   "how": "earnings",
+   "method": "P:CES0800000003/SA"
   },
   {
    "line": 306,
@@ -2431,11 +2432,11 @@
    "group": "Core services ex housing",
    "core": true,
    "weight": 0.195,
-   "mom": 0.106,
+   "mom": 0.099,
    "headBp": 0.02,
    "coreBp": 0.02,
-   "how": "own history",
-   "method": "avg24"
+   "how": "earnings",
+   "method": "P:CES6500000003/SA+w"
   },
   {
    "line": 319,
@@ -2467,11 +2468,11 @@
    "group": "Core services ex housing",
    "core": true,
    "weight": 0.073,
-   "mom": 0.25,
+   "mom": 0.326,
    "headBp": 0.02,
-   "coreBp": 0.02,
-   "how": "own history",
-   "method": "avg24"
+   "coreBp": 0.03,
+   "how": "earnings",
+   "method": "P:CES6500000003/SA"
   },
   {
    "line": 322,
@@ -2503,11 +2504,11 @@
    "group": "Core services ex housing",
    "core": true,
    "weight": 0.13,
-   "mom": 0.14,
-   "headBp": 0.02,
-   "coreBp": 0.02,
-   "how": "own history",
-   "method": "avg24"
+   "mom": 0.212,
+   "headBp": 0.03,
+   "coreBp": 0.03,
+   "how": "earnings",
+   "method": "P:CES0800000003/SA"
   },
   {
    "line": 325,
@@ -2527,11 +2528,11 @@
    "group": "Core services ex housing",
    "core": true,
    "weight": 0.051,
-   "mom": 0.255,
+   "mom": 0.212,
    "headBp": 0.01,
    "coreBp": 0.01,
-   "how": "own history",
-   "method": "avg24"
+   "how": "earnings",
+   "method": "P:CES0800000003/SA"
   },
   {
    "line": 328,
@@ -2671,21 +2672,21 @@
    "group": "Core services ex housing",
    "core": true,
    "weight": 3.166,
-   "mom": 0.286,
-   "headBp": 0.9,
-   "coreBp": 1.02,
-   "how": "own history",
-   "method": "avg12"
+   "mom": 0.326,
+   "headBp": 1.03,
+   "coreBp": 1.16,
+   "how": "earnings",
+   "method": "P:CES6500000003/SA"
   }
  ],
  "backtest": {
   "stats": {
-   "headMae": 3.9,
-   "headRmse": 4.79,
-   "coreMae": 4.31,
+   "headMae": 3.87,
+   "headRmse": 4.78,
+   "coreMae": 4.28,
    "coreRmse": 5.57,
-   "headBias": -1.07,
-   "coreBias": -0.86
+   "headBias": -1.01,
+   "coreBias": -0.78
   },
   "months": [
    {
@@ -2954,21 +2955,21 @@
    },
    {
     "m": "2026-09",
-    "head": 0.468,
+    "head": 0.479,
     "aHead": 0.5,
-    "core": 0.298,
+    "core": 0.309,
     "aCore": 0.325,
-    "yHead": 3.64,
+    "yHead": 3.65,
     "ayHead": 3.67,
-    "yCore": 3.11,
+    "yCore": 3.13,
     "ayCore": 3.14,
     "excluded": false
    },
    {
     "m": "2026-10",
-    "head": 0.35,
+    "head": 0.355,
     "aHead": 0.318,
-    "core": 0.329,
+    "core": 0.334,
     "aCore": 0.293,
     "yHead": 3.88,
     "ayHead": 3.84,
@@ -2979,13 +2980,13 @@
   ]
  },
  "nextReleases": {
-  "CPI": "2026-12-10",
+  "CPI": null,
   "PPI": "2026-12-15",
   "PCE": "2026-12-23"
  },
  "warnings": [
   "BLS CPI SS53031 has not updated since 2026-04 (renamed or discontinued?)"
  ],
- "updated": "2026-11-25T13:35:35.124Z",
+ "updated": "2026-12-10T05:15:11.912Z",
  "newWarnings": []
 }
