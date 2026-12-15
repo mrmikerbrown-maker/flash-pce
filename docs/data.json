@@ -1,30 +1,31 @@
 {
  "target": "2026-11",
  "lastPublished": "2026-10",
- "status": "provisional",
+ "status": "final",
  "cpiIn": true,
- "ppiIn": false,
+ "ppiIn": true,
  "headline": {
-  "mom": 0.051,
-  "ann": 0.61,
+  "mom": 0.054,
+  "ann": 0.65,
   "yoy": 3.69
  },
  "core": {
-  "mom": 0.253,
-  "ann": 3.08,
-  "yoy": 3.36
+  "mom": 0.257,
+  "ann": 3.13,
+  "yoy": 3.37
  },
  "coverage": {
   "CPI": 66.9,
-  "own history": 29.3,
+  "own history": 12.6,
+  "PPI": 16.7,
   "earnings": 3.8
  },
  "groups": {
-  "Core goods": 0.1,
+  "Core goods": 0,
   "Food": 3.2,
   "Energy": -19.7,
   "Housing": 3.9,
-  "Core services ex housing": 18.8
+  "Core services ex housing": 19.2
  },
  "lines": [
   {
@@ -369,11 +370,11 @@
    "group": "Core goods",
    "core": true,
    "weight": 1.143,
-   "mom": 0.076,
-   "headBp": 0.09,
-   "coreBp": 0.1,
+   "mom": 0.023,
+   "headBp": 0.03,
+   "coreBp": 0.03,
    "how": "CPI",
-   "method": "C:SEEE02/SA"
+   "method": "C:SEEE02|P:PCU513210513210/SA"
   },
   {
    "line": 51,
@@ -885,11 +886,11 @@
    "group": "Core goods",
    "core": true,
    "weight": 0.002,
-   "mom": 0.216,
+   "mom": 0.186,
    "headBp": 0,
    "coreBp": 0,
-   "how": "own history",
-   "method": "avg24"
+   "how": "PPI",
+   "method": "P:WPU0381/SA"
   },
   {
    "line": 112,
@@ -1329,11 +1330,11 @@
    "group": "Core services ex housing",
    "core": true,
    "weight": 3.92,
-   "mom": 0.086,
-   "headBp": 0.34,
-   "coreBp": 0.38,
-   "how": "own history",
-   "method": "avg24"
+   "mom": 0.034,
+   "headBp": 0.14,
+   "coreBp": 0.15,
+   "how": "PPI",
+   "method": "P:PCU621111621111/SA+w"
   },
   {
    "line": 175,
@@ -1353,11 +1354,11 @@
    "group": "Core services ex housing",
    "core": true,
    "weight": 1.045,
-   "mom": 0.109,
-   "headBp": 0.11,
-   "coreBp": 0.13,
-   "how": "own history",
-   "method": "avg6"
+   "mom": 0.092,
+   "headBp": 0.1,
+   "coreBp": 0.11,
+   "how": "PPI",
+   "method": "P:PCU621610621610/SA+w"
   },
   {
    "line": 178,
@@ -1365,11 +1366,11 @@
    "group": "Core services ex housing",
    "core": true,
    "weight": 0.248,
-   "mom": 0.168,
-   "headBp": 0.04,
-   "coreBp": 0.05,
-   "how": "own history",
-   "method": "avg24"
+   "mom": 0.027,
+   "headBp": 0.01,
+   "coreBp": 0.01,
+   "how": "PPI",
+   "method": "P:PCU621511621511|P:PCU621512621512/SA"
   },
   {
    "line": 180,
@@ -1401,11 +1402,11 @@
    "group": "Core services ex housing",
    "core": true,
    "weight": 5.216,
-   "mom": 0.26,
-   "headBp": 1.36,
-   "coreBp": 1.53,
-   "how": "own history",
-   "method": "avg24"
+   "mom": 0.156,
+   "headBp": 0.81,
+   "coreBp": 0.91,
+   "how": "PPI",
+   "method": "P:PCU622---622---/SA+w"
   },
   {
    "line": 185,
@@ -1413,11 +1414,11 @@
    "group": "Core services ex housing",
    "core": true,
    "weight": 0.893,
-   "mom": 0.26,
-   "headBp": 0.23,
-   "coreBp": 0.26,
-   "how": "own history",
-   "method": "avg24"
+   "mom": 0.156,
+   "headBp": 0.14,
+   "coreBp": 0.16,
+   "how": "PPI",
+   "method": "P:PCU622---622---/SA+w"
   },
   {
    "line": 186,
@@ -1425,11 +1426,11 @@
    "group": "Core services ex housing",
    "core": true,
    "weight": 1.614,
-   "mom": 0.26,
-   "headBp": 0.42,
-   "coreBp": 0.47,
-   "how": "own history",
-   "method": "avg24"
+   "mom": 0.155,
+   "headBp": 0.25,
+   "coreBp": 0.28,
+   "how": "PPI",
+   "method": "P:PCU622---622---/SA+w"
   },
   {
    "line": 188,
@@ -1437,11 +1438,11 @@
    "group": "Core services ex housing",
    "core": true,
    "weight": 0.326,
-   "mom": 0.27,
-   "headBp": 0.09,
-   "coreBp": 0.1,
-   "how": "own history",
-   "method": "avg24"
+   "mom": 0.091,
+   "headBp": 0.03,
+   "coreBp": 0.03,
+   "how": "PPI",
+   "method": "P:PCU623110623110/SA+w"
   },
   {
    "line": 189,
@@ -1449,11 +1450,11 @@
    "group": "Core services ex housing",
    "core": true,
    "weight": 0.936,
-   "mom": 0.27,
-   "headBp": 0.25,
-   "coreBp": 0.28,
-   "how": "own history",
-   "method": "avg24"
+   "mom": 0.09,
+   "headBp": 0.08,
+   "coreBp": 0.1,
+   "how": "PPI",
+   "method": "P:PCU623110623110/SA+w"
   },
   {
    "line": 192,
@@ -1581,11 +1582,11 @@
    "group": "Core services ex housing",
    "core": true,
    "weight": 1.021,
-   "mom": 1.145,
-   "headBp": 1.17,
-   "coreBp": 1.31,
-   "how": "own history",
-   "method": "avg12"
+   "mom": 3.219,
+   "headBp": 3.29,
+   "coreBp": 3.7,
+   "how": "PPI",
+   "method": "P:PCU4811114811111/SA+w"
   },
   {
    "line": 208,
@@ -1989,11 +1990,11 @@
    "group": "Core services ex housing",
    "core": true,
    "weight": 0.049,
-   "mom": 0.489,
-   "headBp": 0.02,
-   "coreBp": 0.03,
-   "how": "own history",
-   "method": "avg24"
+   "mom": -0.698,
+   "headBp": -0.03,
+   "coreBp": -0.04,
+   "how": "PPI",
+   "method": "P:PCU5231505231501/SA"
   },
   {
    "line": 263,
@@ -2013,11 +2014,11 @@
    "group": "Core services ex housing",
    "core": true,
    "weight": 0.03,
-   "mom": 2.248,
-   "headBp": 0.07,
-   "coreBp": 0.08,
-   "how": "own history",
-   "method": "avg24"
+   "mom": -0.698,
+   "headBp": -0.02,
+   "coreBp": -0.02,
+   "how": "PPI",
+   "method": "P:PCU5231505231501/SA"
   },
   {
    "line": 266,
@@ -2037,11 +2038,11 @@
    "group": "Core services ex housing",
    "core": true,
    "weight": 0.047,
-   "mom": 0.433,
-   "headBp": 0.02,
-   "coreBp": 0.02,
-   "how": "own history",
-   "method": "avg3"
+   "mom": -0.698,
+   "headBp": -0.03,
+   "coreBp": -0.04,
+   "how": "PPI",
+   "method": "P:PCU5231505231501/SA"
   },
   {
    "line": 268,
@@ -2061,11 +2062,11 @@
    "group": "Core services ex housing",
    "core": true,
    "weight": 0.126,
-   "mom": 1.292,
-   "headBp": 0.16,
-   "coreBp": 0.18,
-   "how": "own history",
-   "method": "avg24"
+   "mom": 0.853,
+   "headBp": 0.11,
+   "coreBp": 0.12,
+   "how": "PPI",
+   "method": "P:PCU5221105221103/SA"
   },
   {
    "line": 271,
@@ -2085,11 +2086,11 @@
    "group": "Core services ex housing",
    "core": true,
    "weight": 0.08,
-   "mom": 0.11,
-   "headBp": 0.01,
-   "coreBp": 0.01,
-   "how": "own history",
-   "method": "avg3"
+   "mom": -0.044,
+   "headBp": 0,
+   "coreBp": 0,
+   "how": "PPI",
+   "method": "P:PCU524126524126/SA"
   },
   {
    "line": 276,
@@ -2097,11 +2098,11 @@
    "group": "Core services ex housing",
    "core": true,
    "weight": 1.177,
-   "mom": 0.479,
-   "headBp": 0.56,
-   "coreBp": 0.63,
-   "how": "own history",
-   "method": "avg24"
+   "mom": 0.368,
+   "headBp": 0.43,
+   "coreBp": 0.49,
+   "how": "PPI",
+   "method": "P:PCU524114524114/SA+w"
   },
   {
    "line": 277,
@@ -2682,12 +2683,12 @@
  ],
  "backtest": {
   "stats": {
-   "headMae": 3.87,
-   "headRmse": 4.78,
-   "coreMae": 4.28,
-   "coreRmse": 5.57,
-   "headBias": -1.01,
-   "coreBias": -0.78
+   "headMae": 3.92,
+   "headRmse": 4.82,
+   "coreMae": 4.38,
+   "coreRmse": 5.61,
+   "headBias": -0.93,
+   "coreBias": -0.7
   },
   "months": [
    {
@@ -2932,9 +2933,9 @@
    },
    {
     "m": "2026-07",
-    "head": 0.075,
+    "head": 0.079,
     "aHead": 0.06,
-    "core": 0.151,
+    "core": 0.157,
     "aCore": 0.138,
     "yHead": 3.39,
     "ayHead": 3.37,
@@ -2944,9 +2945,9 @@
    },
    {
     "m": "2026-08",
-    "head": 0.327,
+    "head": 0.331,
     "aHead": 0.335,
-    "core": 0.274,
+    "core": 0.279,
     "aCore": 0.274,
     "yHead": 3.45,
     "ayHead": 3.46,
@@ -2956,25 +2957,25 @@
    },
    {
     "m": "2026-09",
-    "head": 0.479,
+    "head": 0.476,
     "aHead": 0.5,
-    "core": 0.309,
+    "core": 0.307,
     "aCore": 0.325,
-    "yHead": 3.65,
+    "yHead": 3.64,
     "ayHead": 3.67,
-    "yCore": 3.13,
+    "yCore": 3.12,
     "ayCore": 3.14,
     "excluded": false
    },
    {
     "m": "2026-10",
-    "head": 0.355,
+    "head": 0.363,
     "aHead": 0.318,
-    "core": 0.334,
+    "core": 0.344,
     "aCore": 0.293,
-    "yHead": 3.88,
+    "yHead": 3.89,
     "ayHead": 3.84,
-    "yCore": 3.3,
+    "yCore": 3.31,
     "ayCore": 3.26,
     "excluded": false
    }
@@ -2982,12 +2983,12 @@
  },
  "nextReleases": {
   "CPI": null,
-  "PPI": "2026-12-15",
+  "PPI": null,
   "PCE": "2026-12-23"
  },
  "warnings": [
   "BLS CPI SS53031 has not updated since 2026-04 (renamed or discontinued?)"
  ],
- "updated": "2026-12-10T13:41:06.393Z",
+ "updated": "2026-12-15T13:35:34.632Z",
  "newWarnings": []
 }
