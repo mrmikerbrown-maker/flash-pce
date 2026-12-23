@@ -17,6 +17,18 @@
   "status": "final",
   "asOf": "2026-12-15T13:35:34.632Z",
   "yHead": 3.69,
-  "yCore": 3.37
+  "yCore": 3.37,
+  "aHead": 0.0557,
+  "aCore": 0.2458,
+  "ayHead": 3.7502,
+  "ayCore": 3.4131
+ },
+ "2026-12": {
+  "head": 0.283,
+  "core": 0.269,
+  "status": "waiting",
+  "yHead": 3.71,
+  "yCore": 3.36,
+  "asOf": "2026-12-23T13:36:00.722Z"
  }
 }
